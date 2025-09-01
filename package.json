@@ -1,0 +1,29 @@
+{
+  "name": "image-server",
+  "version": "1.0.0",
+  "description": "https image server open-source",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JustL0/image-server.git"
+  },
+  "keywords": [
+    "image",
+    "server"
+  ],
+  "author": "Arda Altun (JustL)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/JustL0/image-server/issues"
+  },
+  "homepage": "https://github.com/JustL0/image-server#readme",
+  "dependencies": {
+    "fastify": "^5.5.0",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "url": "^0.11.4"
+  }
+}
